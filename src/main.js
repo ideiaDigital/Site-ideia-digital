@@ -52,7 +52,7 @@ counters.forEach((counter) => counterObserver.observe(counter));
 
 const hero = document.querySelector(".hero");
 const stage = document.querySelector(".hero-stage");
-const hoverCards = document.querySelectorAll(".portfolio-card, .proof-item, .step, .showcase-panel, .plan-card");
+const hoverCards = document.querySelectorAll(".portfolio-card, .proof-item, .step, .showcase-panel, .plan-card, .testimonial-card");
 
 if (hero && stage && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   hero.addEventListener("pointermove", (event) => {
